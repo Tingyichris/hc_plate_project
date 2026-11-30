@@ -1,2 +1,5 @@
 # Projects below are tracked as Git submodules.
 
+
+# Local agent rules contain deployment credentials; never commit.
+AGENTS.md
